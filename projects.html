@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Projects | Onkar Pawar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav-container">
+        <div class="logo">OP<span>.</span></div>
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </div>
+</header>
+
+<main class="section">
+    <div class="container">
+        <h1>Projects</h1>
+        <p class="section-intro">
+            Below are some of my key projects with short descriptions and technology stacks.
+        </p>
+
+        <article id="gym" class="card project-detail">
+            <h2>Gym Management System (MVC)</h2>
+            <p>
+                A web application that helps gym owners manage members, plans, payments,
+                and attendance.
+            </p>
+            <ul class="tag-list">
+                <li>ASP.NET MVC</li>
+                <li>C#</li>
+                <li>SQL Server</li>
+                <li>Bootstrap</li>
+            </ul>
+            <p>
+                Features include role-based access, CRUD operations for members and trainers,
+                and basic reporting. Developed using layered architecture with DAL, BAL, and MVC.
+            </p>
+        </article>
+
+        <article id="student" class="card project-detail">
+            <h2>Student Management CRUD</h2>
+            <p>
+                A small MVC project to manage student records with two dropdowns, cascading
+                selections, and stored procedures.
+            </p>
+            <ul class="tag-list">
+                <li>ASP.NET MVC</li>
+                <li>T-SQL</li>
+                <li>Stored Procedures</li>
+            </ul>
+            <p>
+                Includes create, update, delete, and list features for student data. Also includes
+                validation and clean UI design.
+            </p>
+        </article>
+
+        <article id="portfolio" class="card project-detail">
+            <h2>Responsive Portfolio Site</h2>
+            <p>
+                This multi-page portfolio website built with only HTML, CSS, and JavaScript.
+                It features reusable components, a responsive layout, and a simple contact form.
+            </p>
+            <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+            </ul>
+            <p>
+                The code is structured and easy to customize: update text, colors, and links
+                to match your personal brand.
+            </p>
+        </article>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> Onkar Pawar. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="mailto:youremail@example.com">Email</a>
+            <a href="https://github.com/your-github" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
